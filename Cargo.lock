@@ -5170,8 +5170,7 @@ checksum = "45373be0355f53d1ca1065b9585be9924c7090c4bdc327ebf5a7924feeea6325"
 [[package]]
 name = "rspotify-model"
 version = "0.16.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "84b95fb66a9915464f94c7ce94af7f7b429708583bfd6b612f165f335364a8c5"
+source = "git+https://github.com/santiagonbernardes/rspotify?rev=2ba6155b07ec0b11ded8f1b26ed0e27315e6459c#2ba6155b07ec0b11ded8f1b26ed0e27315e6459c"
 dependencies = [
  "chrono",
  "enum_dispatch",
